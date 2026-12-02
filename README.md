@@ -4,7 +4,7 @@
 [![rank](https://makefun/badge/u-gentle-marten-81-one-pack-one-seriously-upgraded-7cd10af4/Zikri167/makefun-one-pack-02/rank.svg)](https://make.fun/bounty/u-gentle-marten-81-one-pack-one-seriously-upgraded-7cd10af4)
 [![reward](https://makefun/badge/u-gentle-marten-81-one-pack-one-seriously-upgraded-7cd10af4/Zikri167/makefun-one-pack-02/reward.svg)](https://make.fun/bounty/u-gentle-marten-81-one-pack-one-seriously-upgraded-7cd10af4)
 
-This is a $2 winner-take-all make.fun entry for One Pack, One Seriously Upgraded Bowl. The bowl is a smoked paprika tomato upgrade of a single pack of chicken instant noodles: chorizo oil and golden mushrooms, paprika bloomed for thirty seconds, tomatoes and honey cooked jammy, a silky poached egg, and a lemon and breadcrumb finish. It works because smoky richness, tomato sweetness, lemon acid and chilli heat arrive in layers, while the noodles keep their springy bite and still taste of themselves.
+This is a $2 winner-take-all make.fun entry for One Pack, One Seriously Upgraded Bowl. The bowl is a prawn-shell oil upgrade of a single pack of chicken instant noodles: shells and garlic fried into an orange seafood oil, prawns and staged greens, an egg yolk tempered off the heat until the broth turns silky, and a lime, shallot and chilli-crisp finish. It works because deep seafood savouriness, silky richness, lime acid and chilli heat arrive in layers, while the noodles keep their springy bite and still taste of themselves.
 
 ## Run it
 

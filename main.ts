@@ -1,23 +1,23 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-const RECIPE = `Smoked Paprika Tomato
+const RECIPE = `Prawn-Shell Oil, Silky Broth
 1 pack chicken noodles 85 g, whole sachet.
-Broth: 380 ml water, sachet, 100 g tomatoes, 1 tsp smoked paprika 2 g, 1 tbsp olive oil 15 ml, 1 garlic clove 3 g, 1 tsp honey 7 g.
-Protein and veg: 40 g chorizo, 50 g mushrooms, 50 g spinach, 40 g red pepper, 1 egg 55 g.
-Toppings: 1 tbsp parsley 3 g, 2 tsp lemon juice 10 ml, 1 tbsp breadcrumbs 8 g, 1 red chilli 5 g.
-Cook: 1) Chorizo medium 2 min until oil reds; mushrooms 2 min golden. 2) Garlic, paprika 30 s only or bitter. 3) Tomatoes, honey 2 min until jammy. 4) Water and sachet; boil high. 5) Noodles, pepper 2 min 30 s; spinach 20 s. 6) Crack egg in, lid on, simmer 2 min, yolk silky. 7) Lemon, parsley, crumbs, chilli over; serve steaming.
-Variations: 1) Chickpeas 80 g, 2 min, skip chorizo. 2) Prawns 80 g, 90 s.
-Tips: 1) Noodles 30 s under pack time stay springy, never soggy. 2) Exact 380 ml water: broth clings, rich not thin; serve at once. 3) Lemon, crumbs last: acid lifts richness, crumbs crisp.`;
+Broth: 380 ml water, sachet, 1 tsp soy sauce 5 ml, 1/2 tsp sugar, 1 tsp lime juice 5 ml.
+Protein and veg: 6 raw prawns 90 g with shells, 60 g choy sum, 40 g bean sprouts, 1 egg 55 g.
+Toppings: 2 garlic cloves 6 g, 1 red chilli 5 g, 2 spring onions 20 g, 1 tbsp fried shallots 5 g, 1 tsp chilli crisp 5 ml, 2 tsp oil 10 ml.
+Cook: 1) Oil medium: shells, garlic 3 min until orange, fragrant; lift out shells. 2) Add water, sachet, soy, sugar; boil high. 3) Noodles and choy sum stems 2 min. 4) Prawns, leaves, sprouts 90 s until pink. 5) Off heat: whisk yolk with 3 tbsp broth, stir in glossy; white ribbons 20 s. 6) Lime in; top with chilli, spring onion, shallots, chilli crisp.
+Variations: 1) Squid 80 g rings, 60 s only. 2) Tofu puffs 60 g, simmer 2 min.
+Tips: 1) Shell oil: deep seafood flavour from shells you would bin. 2) Noodles 30 s early stay springy in hot broth. 3) Yolk off boil: silky broth, never scrambled.`;
 
 const REQUIRED = [
   "85 g",
   "380 ml",
-  "40 g chorizo",
-  "50 g mushrooms",
-  "50 g spinach",
+  "90 g with shells",
+  "60 g choy sum",
+  "40 g bean sprouts",
   "1 egg 55 g",
-  "2 min 30 s",
+  "90 s",
   "Variations:",
   "Tips:",
 ];
